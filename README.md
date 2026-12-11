@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Parv Vats 👋
 
-<!--
-**Parv161/Parv161** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate interested in software development, problem-solving and open-source technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🎓 Pursuing B.Tech in Computer Science.
+- 💻 Learning Data Structures and Algorithms using C++.
+- 🌐 Exploring Full-Stack Development.
+- 🌱 Currently learning Git, GitHub and Open Source Contribution.
+- 🎯 Working towards contributing to Google Summer of Code (GSoC).
+
+### Technical Skills
+- **Languages:** C++, JavaScript (learning), Python (learning)
+- **Core Concepts:** Data Structures and Algorithms, Object-Oriented Programming
+- **Tools:** Git, GitHub, VS Code
+
+### Projects
+- **SpendWise:** Financial management and expense tracking application.
+- **Reminder Website:** A reminder application designed to help users manage daily tasks.
+
+### Current Goals
+- Improve problem-solving skills.
+- Contribute to open-source projects.
+- Develop production-quality software.
+- Participate in Google Summer of Code.
+
+### Connect With Me
+- GitHub: https://github.com/Parv161
